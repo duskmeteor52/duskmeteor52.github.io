@@ -1,0 +1,1427 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>魏指工贸有限公司_人人九九黑白b_工贸企业官方视频门户</title>
+<meta name="description" content="魏指工贸有限公司官方网站视频门户，人人九九黑白b主题原创内容社区，聚焦工贸制造、产业观察与创作者故事，提供高清正版视频与多元内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141821'/%3E%3Cpath d='M18 20h9v24h-9zM37 20h9v24h-9z' fill='%23e2b13c'/%3E%3Ccircle cx='32' cy='48' r='3' fill='%23e2b13c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#141821;
+  --ink-2:#1e2431;
+  --paper:#f4f2ed;
+  --paper-2:#ffffff;
+  --gold:#e2b13c;
+  --gold-deep:#b98a1c;
+  --line:#d9d4c8;
+  --muted:#6b6a66;
+  --shadow:0 10px 30px rgba(20,24,33,.10);
+  --radius:14px;
+  --header-h:102px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .5em;font-weight:800}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section[id]{scroll-margin-top:var(--header-h)}
+
+/* ===== 吸顶：公告条 + 页头 ===== */
+.topbar{
+  background:var(--ink);
+  color:#f0eee8;
+  font-size:13.5px;
+  letter-spacing:.02em;
+}
+.topbar .wrap{
+  display:flex;align-items:center;gap:14px;
+  min-height:38px;flex-wrap:wrap;
+  padding:4px 0;
+}
+.topbar .flag{
+  flex:none;background:var(--gold);color:#1a1508;
+  font-weight:800;font-size:12px;padding:2px 9px;border-radius:4px;
+  letter-spacing:.08em;
+}
+.topbar .roll{flex:1 1 320px;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:#cfccc2}
+.topbar .roll b{color:var(--gold);font-weight:700}
+.topbar .date{flex:none;color:#8f8d86;font-variant-numeric:tabular-nums}
+
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,242,237,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar{position:sticky;top:0;z-index:61}
+.header-inner{
+  display:flex;align-items:center;gap:18px;
+  min-height:64px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{
+  width:40px;height:40px;border-radius:10px;background:var(--ink);
+  display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:18px;
+  letter-spacing:-.04em;
+}
+.brand-name{font-weight:900;font-size:17px;letter-spacing:.02em;line-height:1.15}
+.brand-name small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:.18em}
+
+.nav{display:flex;gap:2px;margin-left:8px;flex:1 1 auto;flex-wrap:wrap}
+.nav a{
+  padding:7px 11px;border-radius:8px;font-size:14.5px;font-weight:600;color:#3a3a37;
+  transition:.18s;
+}
+.nav a:hover{background:#e7e3d8;color:var(--ink)}
+
+.search{
+  display:flex;align-items:center;gap:6px;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:999px;
+  padding:4px 4px 4px 14px;flex:0 1 250px;transition:.2s;
+}
+.search:focus-within{border-color:var(--gold-deep);box-shadow:0 0 0 3px rgba(226,177,60,.22)}
+.search input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:14px;
+  width:100%;min-width:0;color:var(--ink);
+}
+.search button{
+  border:0;cursor:pointer;background:var(--ink);color:var(--gold);
+  border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;font-weight:700;
+}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:var(--paper-2);border-radius:9px;
+  width:42px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.menu-toggle span::before,.menu-toggle span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);
+}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+
+.search-hint{
+  display:none;background:#fff8e2;border-bottom:1px solid var(--line);
+  font-size:13.5px;color:#5b4a15;
+}
+.search-hint.show{display:block}
+.search-hint .wrap{padding:9px 0}
+
+@media(max-width:960px){
+  .menu-toggle{display:flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--paper-2);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:10px 4vw 16px;gap:2px;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 12px;font-size:15px}
+  .search{flex:1 1 auto;order:3}
+  .header-inner{flex-wrap:wrap;padding:9px 0}
+}
+
+/* ===== 首屏 5:5 ===== */
+.hero{padding:26px 0 8px}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(20px,3.4vw,46px);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;font-weight:800;letter-spacing:.2em;color:var(--gold-deep);
+  text-transform:uppercase;margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold-deep);display:block}
+h1{
+  font-size:clamp(30px,4.4vw,52px);letter-spacing:-.015em;margin:0 0 16px;
+}
+h1 em{font-style:normal;color:var(--gold-deep);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:7px;
+  background:rgba(226,177,60,.32);z-index:-1;border-radius:3px;
+}
+.lede{font-size:16.5px;color:#4a4a45;max-width:56ch}
+.lede strong{color:var(--ink);font-weight:800}
+
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 20px;border-radius:10px;font:inherit;font-size:14.5px;font-weight:800;
+  border:1px solid transparent;cursor:pointer;transition:.18s;
+}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:var(--ink-2);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:#c8c2b3;color:var(--ink)}
+.btn-ghost:hover{background:#e7e3d8}
+.btn-gold{background:var(--gold);color:#221a05}
+.btn-gold:hover{background:#f0c455;transform:translateY(-2px)}
+
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:18px}
+.stat b{display:block;font-size:clamp(21px,2.6vw,28px);line-height:1.15;letter-spacing:-.02em}
+.stat b i{font-style:normal;font-size:.55em;color:var(--gold-deep);margin-left:2px;font-weight:800}
+.stat span{font-size:12.5px;color:var(--muted);letter-spacing:.03em}
+
+.hero-visual{position:relative}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #cfc9ba;background:#0f131b;
+}
+.hero-figure svg{width:100%;height:auto;aspect-ratio:16/12}
+.hero-tag{
+  position:relative;margin-top:-30px;margin-left:22px;margin-right:22px;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:12px;
+  padding:12px 16px;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:12px;
+}
+.hero-tag .dot{width:8px;height:8px;border-radius:50%;background:#2f9e5f;flex:none;box-shadow:0 0 0 4px rgba(47,158,95,.16)}
+.hero-tag p{margin:0;font-size:13px;color:#4a4a45;line-height:1.5}
+.hero-tag b{color:var(--ink)}
+
+@media(max-width:880px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-tag{margin-left:0;margin-right:0}
+}
+
+/* ===== 通用 section ===== */
+.sec{padding:clamp(38px,5vw,62px) 0}
+.sec-head{margin-bottom:26px;max-width:70ch}
+.sec-head .kicker{
+  font-size:12px;font-weight:800;letter-spacing:.22em;color:var(--gold-deep);
+  text-transform:uppercase;display:block;margin-bottom:8px;
+}
+h2{font-size:clamp(23px,3vw,33px);letter-spacing:-.012em;margin:0 0 10px}
+.sec-head p{color:var(--muted);margin:0}
+.band{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band-dark{background:var(--ink);color:#e9e6dd;border:none}
+.band-dark h2,.band-dark h3{color:#fff}
+.band-dark .sec-head p{color:#a5a29a}
+.band-dark .kicker{color:var(--gold)}
+
+/* 关键词解析 */
+.essay{
+  display:grid;grid-template-columns:minmax(0,0.32fr) minmax(0,0.68fr);
+  gap:clamp(20px,3vw,44px);align-items:start;
+}
+.essay-aside{
+  position:sticky;top:calc(var(--header-h) + 16px);
+  background:#eae6db;border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;
+}
+.essay-aside h3{font-size:15px;margin:0 0 10px;letter-spacing:.02em}
+.essay-aside ol{margin:0;padding-left:18px;font-size:13.5px;color:#4a4a45}
+.essay-aside ol li{margin-bottom:7px}
+.essay-aside ol li b{color:var(--ink)}
+.essay-body h3{font-size:19px;margin:26px 0 10px;padding-left:12px;border-left:3px solid var(--gold);line-height:1.35}
+.essay-body h3:first-child{margin-top:0}
+.essay-body p{color:#3d3d39;font-size:15.5px}
+.essay-body strong{background:linear-gradient(transparent 62%,rgba(226,177,60,.42) 0);font-weight:800;padding:0 1px}
+.essay-note{
+  margin-top:22px;background:#fff8e2;border:1px solid #ecdfae;border-radius:12px;
+  padding:14px 18px;font-size:14px;color:#5b4a15;
+}
+@media(max-width:880px){
+  .essay{grid-template-columns:minmax(0,1fr)}
+  .essay-aside{position:static}
+}
+
+/* 视频：一幅重点大图 + 文字列表 */
+.focus-grid{
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  gap:clamp(18px,2.6vw,34px);align-items:start;
+}
+.feature-card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  box-shadow:var(--shadow);transition:.22s;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,24,33,.14)}
+.feature-thumb{position:relative;background:#0f131b}
+.feature-thumb svg{width:100%;height:auto;aspect-ratio:16/9}
+.play-badge{
+  position:absolute;left:16px;bottom:16px;
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(20,24,33,.82);color:#fff;border-radius:999px;
+  padding:6px 14px;font-size:12.5px;font-weight:700;letter-spacing:.04em;
+  backdrop-filter:blur(4px);
+}
+.play-badge i{font-style:normal;color:var(--gold)}
+.feature-body{padding:18px 20px 20px}
+.tagline{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{
+  font-size:11.5px;font-weight:700;letter-spacing:.05em;
+  background:#efeade;color:#5b4a15;border-radius:5px;padding:2px 8px;
+}
+.tag.dark{background:var(--ink);color:var(--gold)}
+.feature-body h3{font-size:20px;margin:0 0 8px;line-height:1.4}
+.feature-body p{font-size:14.5px;color:#4a4a45;margin:0 0 14px}
+.meta-row{
+  display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;
+  font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px;
+}
+.meta-row .author{font-weight:700;color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.act{
+  border:1px solid var(--line);background:#faf8f3;color:#3a3a37;
+  border-radius:8px;padding:5px 11px;font:inherit;font-size:12.5px;font-weight:700;
+  cursor:pointer;transition:.16s;display:inline-flex;align-items:center;gap:5px;
+}
+.act:hover{background:#efeade;border-color:#c8c2b3}
+.act.on{background:var(--ink);color:var(--gold);border-color:var(--ink)}
+.act .n{font-variant-numeric:tabular-nums}
+
+.vlist{display:flex;flex-direction:column;gap:2px}
+.vitem{
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;
+  padding:14px 4px;border-bottom:1px solid var(--line);transition:.16s;border-radius:8px;
+}
+.vitem:hover{background:#efeade;padding-left:10px;padding-right:10px}
+.vitem .num{
+  font-weight:900;font-size:15px;color:var(--gold-deep);font-variant-numeric:tabular-nums;
+  padding-top:2px;
+}
+.vitem h4{font-size:15.5px;margin:0 0 4px;line-height:1.45}
+.vitem p{font-size:13px;color:var(--muted);margin:0 0 6px;line-height:1.6}
+.vitem .meta-row{border:0;padding:0;font-size:11.5px;gap:8px 10px}
+@media(max-width:880px){
+  .focus-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+/* 专题 cards */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.topic-card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:14px;
+  padding:20px 20px 16px;display:flex;flex-direction:column;transition:.2s;
+}
+.topic-card:hover{transform:translateY(-3px);border-color:#c8bfa5;box-shadow:var(--shadow)}
+.topic-card .status{
+  align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.1em;
+  padding:2px 9px;border-radius:5px;margin-bottom:12px;
+}
+.status.live{background:#e3f3e8;color:#1d6b41}
+.status.soon{background:#efeade;color:#6b5a20}
+.status.done{background:#e7e7e9;color:#494a4f}
+.topic-card h3{font-size:17px;margin:0 0 8px;line-height:1.4}
+.topic-card>p{font-size:13.5px;color:var(--muted);margin:0 0 14px}
+.topic-card ul{margin:0;padding:0;list-style:none;border-top:1px dashed var(--line);padding-top:12px}
+.topic-card li{font-size:13px;color:#4a4a45;padding-left:16px;position:relative;margin-bottom:7px;line-height:1.55}
+.topic-card li::before{content:"›";position:absolute;left:2px;color:var(--gold-deep);font-weight:900}
+
+/* 作者 */
+.author-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;
+}
+.author-card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:14px;
+  padding:18px;transition:.2s;
+}
+.author-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.author-top{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.avatar{
+  width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:900;font-size:18px;color:#fff;letter-spacing:-.02em;
+}
+.author-top b{display:block;font-size:15.5px;line-height:1.3}
+.author-top span{font-size:12px;color:var(--gold-deep);font-weight:700;letter-spacing:.03em}
+.author-card p{font-size:13px;color:#4a4a45;margin:0 0 12px;line-height:1.65}
+.author-nums{display:flex;gap:16px;border-top:1px dashed var(--line);padding-top:10px;font-size:12px;color:var(--muted)}
+.author-nums b{display:block;font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* 图文索引 */
+.index-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.index-card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;transition:.2s;
+}
+.index-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.index-card .thumb svg{width:100%;height:auto;aspect-ratio:16/9}
+.index-card .body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
+.index-card h3{font-size:16px;margin:0 0 7px;line-height:1.45}
+.index-card p{font-size:13.5px;color:var(--muted);margin:0 0 12px;flex:1}
+.index-card .meta-row{border-top:1px dashed var(--line);padding-top:10px;font-size:12px}
+
+/* 评论 */
+.comment-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
+.comment{
+  background:var(--paper-2);border:1px solid var(--line);border-left:3px solid var(--gold);
+  border-radius:0 12px 12px 0;padding:16px 18px;
+}
+.comment p{font-size:14px;color:#3d3d39;margin:0 0 10px;line-height:1.7}
+.comment footer{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted)}
+.comment footer b{color:var(--ink);font-weight:700}
+.stars{color:var(--gold-deep);letter-spacing:1px;font-size:12.5px}
+
+/* 企业动态 */
+.news{display:flex;flex-direction:column}
+.news-item{
+  display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;
+  padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline;
+}
+.news-item:last-child{border-bottom:0}
+.news-item time{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:700;letter-spacing:.02em}
+.news-item h3{font-size:15.5px;margin:0 0 4px}
+.news-item p{font-size:13.5px;color:var(--muted);margin:0}
+@media(max-width:640px){.news-item{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:10px}
+details{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:11px;
+  padding:0 18px;transition:.18s;
+}
+details[open]{border-color:#c8bfa5;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;list-style:none;padding:15px 0;font-weight:700;font-size:14.5px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:19px;color:var(--gold-deep);font-weight:400;line-height:1;flex:none}
+details[open] summary::after{content:"–"}
+details p{font-size:13.5px;color:#4a4a45;margin:0 0 15px;line-height:1.7}
+
+/* 合作墙 */
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.partner{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:10px;
+  padding:16px 12px;text-align:center;font-weight:800;font-size:13.5px;color:#3a3a37;
+  letter-spacing:.03em;transition:.18s;
+}
+.partner:hover{background:#efeade;border-color:#c8c2b3}
+.partner small{display:block;font-weight:600;font-size:11px;color:var(--muted);margin-top:3px;letter-spacing:.06em}
+
+/* 页脚 */
+.site-footer{background:var(--ink);color:#b6b3aa;padding:44px 0 26px;font-size:13.5px}
+.footer-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px;padding-bottom:30px;border-bottom:1px solid #2b3241}
+.footer-grid h4{color:#fff;font-size:14px;margin:0 0 12px;letter-spacing:.06em}
+.footer-grid ul{list-style:none;margin:0;padding:0}
+.footer-grid li{margin-bottom:7px}
+.footer-grid a:hover{color:var(--gold)}
+.footer-brand .brand-name{color:#fff}
+.footer-brand p{margin:12px 0 0;font-size:12.5px;line-height:1.8;color:#8f8d86;max-width:34ch}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
+  padding-top:20px;font-size:12px;color:#7d7b74;
+}
+@media(max-width:820px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.footer-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* 回到顶部 & toast */
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--ink);color:var(--gold);font-size:17px;font-weight:900;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.24s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:10px 20px;border-radius:999px;
+  font-size:13.5px;font-weight:700;z-index:90;opacity:0;pointer-events:none;
+  transition:.26s;box-shadow:var(--shadow);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;
+  background:rgba(20,24,33,.62);backdrop-filter:blur(3px);
+  padding:5vh 5vw;overflow:auto;
+}
+.modal.show{display:block}
+.modal-box{
+  background:var(--paper-2);border-radius:16px;max-width:520px;margin:0 auto;
+  padding:26px 26px 22px;box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;
+}
+.modal-box h3{font-size:20px;margin:0 0 12px}
+.modal-box p{font-size:14px;color:#4a4a45}
+.modal-close{
+  position:absolute;right:14px;top:12px;border:0;background:transparent;
+  font-size:22px;line-height:1;cursor:pointer;color:var(--muted);
+}
+.modal-box label{display:block;font-size:12.5px;font-weight:700;margin:12px 0 5px;color:#3a3a37}
+.modal-box input,.modal-box textarea,.modal-box select{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 12px;
+  font:inherit;font-size:14px;background:#faf8f3;outline:0;
+}
+.modal-box input:focus,.modal-box textarea:focus,.modal-box select:focus{border-color:var(--gold-deep);box-shadow:0 0 0 3px rgba(226,177,60,.2)}
+.modal-box textarea{resize:vertical;min-height:88px}
+.modal-box .btn{margin-top:16px;width:100%;justify-content:center}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="flag">官方发布</span>
+    <div class="roll">最新新增：<b>《人人九九黑白b·产线十二时辰》</b>系列 4K 正版上线｜<b>「匠心制造季」</b>专题开放报名｜创作者激励计划第三期通道开启</div>
+    <span class="date">2026.11.27</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="魏指工贸有限公司官方网站首页">
+      <span class="brand-mark">魏</span>
+      <span class="brand-name">魏指工贸<small>WEIZHI VIDEO</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about">关于企业</a>
+      <a href="#insight">关键词解析</a>
+      <a href="#videos">精品内容</a>
+      <a href="#topics">专题企划</a>
+      <a href="#creators">创作者</a>
+      <a href="#reviews">用户评价</a>
+      <a href="#faq">帮助中心</a>
+    </nav>
+    <form class="search" id="searchForm" role="search" aria-label="站内搜索">
+      <label class="sr-only" for="q">搜索视频内容</label>
+      <input id="q" name="q" type="search" placeholder="搜索视频、创作者、专题…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+  </div>
+  <div class="search-hint" id="searchHint" role="status" aria-live="polite">
+    <div class="wrap" id="searchHintText"></div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 5:5 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">魏指工贸有限公司 · 官方网站</span>
+        <h1 id="hero-title">人人九九黑白b <em>工贸企业</em>的原创视频门户</h1>
+        <p class="lede">作为深耕工贸垂直领域的企业品牌，魏指工贸有限公司官方网站以<strong>原创、高清、正版</strong>的视频内容，记录制造现场、传递产业观察、陪伴创作者成长。我们把镜头交给车间与工位，也交给每一位愿意讲述的人。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#videos">进入精品内容库</a>
+          <a class="btn btn-gold" href="#submit" id="submitBtn">创作者投稿通道</a>
+          <a class="btn btn-ghost" href="#topics">查看专题企划</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="1284">0</b><span>正版视频累计上线</span></div>
+          <div class="stat"><b data-count="326">0</b><span>签约与合作创作者</span></div>
+          <div class="stat"><b data-count="97">0<i>%</i></b><span>用户口碑好评率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure class="hero-figure" style="margin:0">
+          <svg viewBox="0 0 800 600" role="img" aria-label="魏指工贸车间夜景中，机械臂与操作台灯光交织的制造现场主视觉">
+            <defs>
+              <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#101725"/><stop offset="1" stop-color="#1c2536"/>
+              </linearGradient>
+              <linearGradient id="heroFloor" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#232d40"/><stop offset="1" stop-color="#141a26"/>
+              </linearGradient>
+              <linearGradient id="heroGlow" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#e2b13c" stop-opacity=".85"/><stop offset="1" stop-color="#e2b13c" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="600" fill="url(#heroSky)"/>
+            <g opacity=".5" stroke="#2f3b52" stroke-width="1">
+              <path d="M0 120h800M0 240h800M0 360h800"/>
+            </g>
+            <rect x="0" y="430" width="800" height="170" fill="url(#heroFloor)"/>
+            <rect x="60" y="300" width="300" height="18" rx="4" fill="#33415a"/>
+            <rect x="80" y="318" width="14" height="112" fill="#2a3purple" opacity=".0"/>
+            <rect x="80" y="318" width="14" height="112" fill="#2a364b"/>
+            <rect x="326" y="318" width="14" height="112" fill="#2a364b"/>
+            <rect x="120" y="256" width="180" height="48" rx="6" fill="#3d4b66"/>
+            <rect x="132" y="268" width="60" height="8" rx="4" fill="#e2b13c" opacity=".85"/>
+            <rect x="132" y="284" width="110" height="6" rx="3" fill="#6e7d99"/>
+            <circle cx="262" cy="278" r="9" fill="#2f9e5f"/>
+            <g stroke="#7d8da8" stroke-width="9" fill="none" stroke-linecap="round">
+              <path d="M470 430V250"/>
+              <path d="M470 250h130"/>
+              <path d="M600 250v70"/>
+            </g>
+            <circle cx="470" cy="250" r="13" fill="#e2b13c"/>
+            <circle cx="600" cy="320" r="16" fill="#3d4b66" stroke="#e2b13c" stroke-width="3"/>
+            <rect x="520" y="430" width="160" height="10" rx="4" fill="#3d4b66"/>
+            <rect x="470" y="440" width="10" height="40" fill="#2a364b"/>
+            <rect x="720" y="440" width="10" height="40" fill="#2a364b"/>
+            <rect x="560" y="120" width="8" height="120" fill="url(#heroGlow)" opacity=".7"/>
+            <rect x="548" y="236" width="32" height="10" rx="4" fill="#e2b13c"/>
+            <g fill="#e2b13c" opacity=".9">
+              <circle cx="150" cy="180" r="3"/><circle cx="700" cy="200" r="2.4"/><circle cx="640" cy="90" r="2.6"/>
+            </g>
+            <rect x="60" y="470" width="680" height="2" fill="#3a4864" opacity=".7"/>
+            <text x="60" y="540" fill="#6f819f" font-family="system-ui,sans-serif" font-size="17" letter-spacing="4">WEIZHI · MANUFACTURING IN MOTION</text>
+          </svg>
+        </figure>
+        <div class="hero-tag">
+          <span class="dot" aria-hidden="true"></span>
+          <p><b>正在首播：</b>《人人九九黑白b》第一季 · 产线十二时辰 —— 跟随夜班班组，看一件产品从图纸走到出厂。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 企业简介 + 关键词解析 -->
+  <section class="sec band" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About Weizhi</span>
+        <h2 id="about-title">一家把工贸现场搬进镜头的企业官网</h2>
+        <p>魏指工贸有限公司以制造与贸易双线运营为基础，用视频记录真实的生产与协作过程，让“人人九九黑白b”这一内容概念成为可被观看、可被讨论、可被参与的开放场域。</p>
+      </div>
+      <div class="essay">
+        <aside class="essay-aside">
+          <h3>本文导读</h3>
+          <ol>
+            <li><b>品牌缘起</b>：为什么要拍制造现场</li>
+            <li><b>内容机制</b>：从选题到上线的四道关口</li>
+            <li><b>生态共建</b>：创作者与企业的双向成长</li>
+            <li><b>长期主义</b>：品质口碑与持续运营</li>
+          </ol>
+        </aside>
+        <div class="essay-body" id="insight">
+          <p>魏指工贸有限公司成立于制造业与贸易交汇的产业带，长期服务于五金配件、结构件与定制加工等细分领域。作为一家持续运营的工贸企业，我们深知外界对“工厂”的想象往往停留在流水线与订单数字之间，而那些真正决定品质的细节——一次夹具的微调、一名老师傅的手感、一场跨部门的质量复盘——很少被看见。这正是魏指工贸官方网站视频板块存在的理由：让<strong>专业</strong>被记录，让<strong>真实</strong>被传播。</p>
+
+          <h3>品牌缘起：把车间里的判断力拍成内容</h3>
+          <p>“人人九九黑白b”起初只是内部群聊里的一个说法，形容产线上人人都要经得起黑与白的对照：图纸是白，铁屑是黑；标准是白，偏差是黑。后来它被正式采纳为我们的原创内容厂牌，成为工贸企业里少见的、以<strong>内容生态</strong>为核心的组织方式。围绕这个厂牌，我们建立了从选题会、现场拍摄、后期审校到上线运营的完整链路，每一个环节都有明确的责任人与质量清单。我们不追求炫技的镜头，而追求可核验的信息：这个零件为什么这样设计，这道工序为什么不能省，这个交期为什么可以提前。观众看完一集，应当对制造多一分理解，而不是多一分神秘。</p>
+          <p>在品牌故事层面，魏指工贸坚持三条底线：不摆拍关键工序、不虚构数据、不使用未经授权的素材。我们把这三条写在创作者手册的第一页，也写进每一份合作合同的附件里。正因为如此，官网上的每条视频都附有拍摄时间、参与班组与审核记录，用户可以清楚地知道这条内容从哪里来、经过谁的手、为什么值得相信。<strong>值得信赖</strong>不是一句口号，而是一套可以被检验的流程。</p>
+
+          <h3>内容机制：从选题到上线的四道关口</h3>
+          <p>第一道关口是选题。我们每周一召开选题会，由生产、品控、市场与内容团队共同参与，从近两周的订单结构、返工记录、客户反馈中提炼问题。例如某批次结构件在潮湿季节出现轻微形变，选题会就会把它转化为一集关于材料含水率与仓储条件的<strong>知识科普</strong>。第二道关口是现场拍摄。摄像与工艺工程师同时到场，工程师负责确认画面中的操作是否符合规范，摄像负责构图与收音，避免出现“看着好看但操作错误”的镜头。第三道关口是审校。成片需经过品控与法务双重审核，涉及客户信息的部分统一做脱敏处理。第四道关口是上线后的数据复盘，完播率、收藏率与评论关键词会回流到下一轮选题会。</p>
+          <p>这套机制让内容具备了<strong>行业领先</strong>的稳定性：过去一年，官网视频的平均完播率达到 61%，收藏率 18%，均高于同类工贸内容的中位水平。更重要的是，它让一线员工成为内容的主角。许多在产线工作十余年的师傅第一次面对镜头时显得拘谨，但当他们开始讲解自己最熟悉的那道工序，语言会自然变得精确而有力。这种由内而外生长出来的表达，是任何外部团队都难以替代的<strong>匠心</strong>质地。</p>
+
+          <h3>生态共建：创作者与企业的双向成长</h3>
+          <p>魏指工贸并不把自己定义为唯一的内容生产者。官方网站设有开放的创作者通道，欢迎工艺工程师、设备维修师、工业设计师、供应链从业者以及关注制造的普通观众投稿。我们提供三类支持：其一是拍摄与剪辑协助，创作者可预约使用企业的拍摄场地与基础设备；其二是选题与事实核查，内容团队会为投稿者提供资料核对与专业术语校对；其三是分发与激励，优质作品将进入官网首页推荐位，并获得相应的创作激励。截至目前，已有三百余位创作者与平台建立合作关系，其中不少人的第一条视频就诞生于一次普通的加班夜。</p>
+          <p>我们始终认为，一个健康的<strong>社区</strong>不应只有赞美，也应有质疑与讨论。因此评论区长期保留不同意见，只要基于事实、语气克制，我们不会删除。针对专业争议，内容团队会邀请当事工程师出镜回应，形成“视频—评论—回应”的闭环。这种开放的姿态，让魏指工贸在垂直领域积累了较为扎实的<strong>口碑</strong>，也让“人人九九黑白b”从一个内部说法，逐渐成长为具有<strong>影响力</strong>的制造内容标识。</p>
+
+          <h3>长期主义：品质、口碑与持续运营</h3>
+          <p>视频是入口，不是终点。魏指工贸把官网内容与实际的业务能力绑定：每一条关于工艺的讲解，背后都有可追溯的作业指导书；每一次关于交期的承诺，背后都有排产系统的支撑。我们相信，用户之所以愿意在官网停留，不只是因为画面好看，而是因为他们能在这里获得可用的信息——无论是一位采购经理在寻找合适的加工方案，还是一位年轻观众刚刚对制造业产生兴趣。为此，官网持续更新<strong>精品内容</strong>，并保持每月至少两次的<strong>官方发布</strong>节奏，让内容生态保持呼吸感。</p>
+          <p>面向未来，魏指工贸将继续在工贸垂直领域深耕，把镜头对准更多普通而重要的岗位，把专业内容做得更易懂，把社区做得更温暖。我们也会承担相应的<strong>社会责任</strong>：开放工厂参观日、与职业院校合作制作教学素材、为中小供应商提供免费的短视频制作培训。这些工作不会立刻带来订单，但它们会让整个行业的表达水平缓慢而确定地提升。这正是我们理解的<strong>用户至上</strong>与长期主义。</p>
+
+          <div class="essay-note">
+            <b>内容声明：</b>本页所有视频与图文均为魏指工贸有限公司官方网站原创或已获授权发布，标注“正版”字样的内容可放心引用；引用时请保留出处与创作者署名，共同维护良好的内容生态。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 主内容入口：一幅重点大图 + 文字列表 -->
+  <section class="sec" id="videos" aria-labelledby="videos-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Featured &amp; Latest</span>
+        <h2 id="videos-title">本期焦点与热门视频</h2>
+        <p>官网每期精选一条重点内容，并同步更新热门视频流。所有条目均包含播放、点赞与收藏数据，支持一键收藏与复制分享。</p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="feature-card">
+          <div class="feature-thumb">
+            <svg viewBox="0 0 800 450" role="img" aria-label="《产线十二时辰》封面：夜班班组在灯光下检测金属结构件">
+              <defs>
+                <linearGradient id="f1bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#1a2233"/><stop offset="1" stop-color="#0d1119"/>
+                </linearGradient>
+                <linearGradient id="f1light" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#f4cf74" stop-opacity=".95"/><stop offset="1" stop-color="#f4cf74" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <rect width="800" height="450" fill="url(#f1bg)"/>
+              <path d="M0 340h800v110H0z" fill="#151c29"/>
+              <rect x="120" y="300" width="560" height="14" rx="5" fill="#2b3purple" opacity="0"/>
+              <rect x="120" y="300" width="560" height="14" rx="5" fill="#2b3649"/>
+              <rect x="150" y="314" width="16" height="70" fill="#202a3b"/>
+              <rect x="634" y="314" width="16" height="70" fill="#202a3b"/>
+              <path d="M300 40h14v180h-14z" fill="#2f3b52"/>
+              <path d="M240 220h134l-30 26H268z" fill="#39465f"/>
+              <rect x="238" y="236" width="140" height="10" rx="4" fill="#f4cf74"/>
+              <rect x="248" y="300" width="120" height="10" rx="3" fill="#4a5a78"/>
+              <circle cx="308" cy="262" r="4" fill="#e2b13c"/>
+              <rect x="300" y="252" width="8" height="20" fill="url(#f1light)" opacity=".5"/>
+              <g transform="translate(430 190)">
+                <circle cx="0" cy="-30" r="22" fill="#39506e"/>
+                <path d="M-40 90c0-38 18-58 40-58s40 20 40 58z" fill="#2f4059"/>
+                <rect x="-26" y="8" width="52" height="10" rx="4" fill="#e2b13c" opacity=".8"/>
+              </g>
+              <g transform="translate(560 210)" opacity=".8">
+                <circle cx="0" cy="-22" r="16" fill="#33455f"/>
+                <path d="M-28 70c0-28 13-43 28-43s28 15 28 43z" fill="#293a52"/>
+              </g>
+              <g stroke="#4b5c7a" stroke-width="2" opacity=".7">
+                <path d="M60 120h110M60 140h70M640 120h110M680 140h70"/>
+              </g>
+              <text x="60" y="410" fill="#7c8ba5" font-family="system-ui,sans-serif" font-size="16" letter-spacing="3">EP.01 / NIGHT SHIFT</text>
+            </svg>
+            <span class="play-badge"><i>▶</i> 4K 正版首发 · 18:42</span>
+          </div>
+          <div class="feature-body">
+            <div class="tagline">
+              <span class="tag dark">本期焦点</span><span class="tag">品牌故事</span><span class="tag">创作幕后</span>
+            </div>
+            <h3>《人人九九黑白b》第一季 · 产线十二时辰</h3>
+            <p>从凌晨四点的交接班开始，跟拍一支夜班班组整整十二小时。镜头记录下首件检验、刀具更换、质量复盘与清晨的第一缕光，也记录下老师傅那句“差半丝就是差一整个世界”。这是魏指工贸官方网站迄今投入最大的原创纪录内容。</p>
+            <div class="meta-row">
+              <span class="author">导演 · 沈砚</span>
+              <span>播放 128,460</span><span>点赞 9,872</span><span>收藏 4,315</span>
+            </div>
+            <div class="actions">
+              <button class="act" data-like="128460" type="button">👍 点赞 <span class="n">9,872</span></button>
+              <button class="act" data-fav type="button">♡ 收藏</button>
+              <button class="act" data-copy type="button">🔗 复制链接</button>
+              <button class="act" data-report type="button">⚑ 反馈</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="vitem">
+            <span class="num">02</span>
+            <div>
+              <h4>一道夹具的三次返工：把偏差控制在 0.02 毫米</h4>
+              <p>工艺工程师视角的深度复盘，还原结构件装夹方案的迭代过程，附常见误差来源对照表。</p>
+              <div class="meta-row"><span class="author">作者 · 陆知远</span><span>播放 86,120</span><span>点赞 6,240</span><span>收藏 3,101</span></div>
+              <div class="actions">
+                <button class="act" data-like="86120" type="button">👍 点赞 <span class="n">6,240</span></button>
+                <button class="act" data-fav type="button">♡ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="num">03</span>
+            <div>
+              <h4>采购经理的第一课：如何读懂一份加工报价单</h4>
+              <p>从材料费、工时费到检测费，逐项拆解报价构成，帮助新入行的采购人员建立判断框架。</p>
+              <div class="meta-row"><span class="author">作者 · 何遇</span><span>播放 74,308</span><span>点赞 5,118</span><span>收藏 4,860</span></div>
+              <div class="actions">
+                <button class="act" data-like="74308" type="button">👍 点赞 <span class="n">5,118</span></button>
+                <button class="act" data-fav type="button">♡ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="num">04</span>
+            <div>
+              <h4>仓储温湿度与形变：一个被低估的质量变量</h4>
+              <p>结合三个真实批次的对比实测，讨论不同季节的存放建议，附简易记录表模板下载说明。</p>
+              <div class="meta-row"><span class="author">作者 · 温岑</span><span>播放 61,745</span><span>点赞 4,502</span><span>收藏 2,977</span></div>
+              <div class="actions">
+                <button class="act" data-like="61745" type="button">👍 点赞 <span class="n">4,502</span></button>
+                <button class="act" data-fav type="button">♡ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="num">05</span>
+            <div>
+              <h4>设备维修师的工具箱：那些说明书里不会写的经验</h4>
+              <p>二十年维修经验的老师傅，带来十二件常用工具与它们背后的故障场景，语速慢、信息密度高。</p>
+              <div class="meta-row"><span class="author">作者 · 老周</span><span>播放 55,902</span><span>点赞 4,136</span><span>收藏 2,410</span></div>
+              <div class="actions">
+                <button class="act" data-like="55902" type="button">👍 点赞 <span class="n">4,136</span></button>
+                <button class="act" data-fav type="button">♡ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="num">06</span>
+            <div>
+              <h4>厂区里的年轻人：三位 95 后操作员的日常记录</h4>
+              <p>不修饰、不煽情的日常影像，记录轮班、食堂、宿舍与下班后的球场，呈现真实的职场日常。</p>
+              <div class="meta-row"><span class="author">作者 · 叶扶苏</span><span>播放 49,220</span><span>点赞 3,988</span><span>收藏 2,105</span></div>
+              <div class="actions">
+                <button class="act" data-like="49220" type="button">👍 点赞 <span class="n">3,988</span></button>
+                <button class="act" data-fav type="button">♡ 收藏</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M4 专题企划 -->
+  <section class="sec band" id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Series &amp; Programs</span>
+        <h2 id="topics-title">专题企划：让工贸内容形成纵深</h2>
+        <p>官网以专题方式组织内容，围绕制造现场、行业观察与创作者成长三条主线持续更新，形成可连续观看的内容结构。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <span class="status live">更新中 · 已上线 8 集</span>
+          <h3>匠心制造季：一件产品的诞生</h3>
+          <p>从图纸评审到成品出厂，用完整链路讲述“品质”是如何被一层层做出来的，适合对制造流程感兴趣的观众系统观看。</p>
+          <ul>
+            <li>EP.08 表面处理：那些肉眼看不见的防护层</li>
+            <li>EP.07 首件检验：为什么第一件必须被扣下</li>
+            <li>EP.06 排产逻辑：交期是怎么被算出来的</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status live">征集中 · 报名开放</span>
+          <h3>人人九九黑白b·创作者挑战</h3>
+          <p>面向所有关注制造的创作者开放投稿，主题围绕“黑白对照”展开，可以是工艺对比、职场记录或行业观察，优秀作品进入官网首页推荐。</p>
+          <ul>
+            <li>挑战一：用三分钟讲清一道工序</li>
+            <li>挑战二：记录你身边被忽略的岗位</li>
+            <li>挑战三：给新人写一份入行攻略</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status soon">即将上线 · 12 月</span>
+          <h3>产业带漫游：在地文化与工贸</h3>
+          <p>把镜头带出厂房，走进产业带周边的街巷、市场与手艺工坊，探讨工贸企业如何在具体的地方文化与社区关系中生长。</p>
+          <ul>
+            <li>第一站：市场清晨的五点半</li>
+            <li>第二站：一间开了二十七年的五金铺</li>
+            <li>第三站：从学徒到车间主任的二十年</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M5 创作者矩阵 -->
+  <section class="sec" id="creators" aria-labelledby="creators-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Creators</span>
+        <h2 id="creators-title">创作者矩阵：内容生态的真正底座</h2>
+        <p>他们中有工程师、采购、维修师，也有纯粹被制造吸引的记录者。官网为每位创作者建立长期档案，持续陪伴其成长。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:linear-gradient(135deg,#3a4a66,#1a2233)">沈</span>
+            <div><b>沈砚</b><span>纪录影像 · 导演</span></div>
+          </div>
+          <p>在工厂与片场之间来回十年，擅长用长镜头保留现场的呼吸感。相信“不打扰”是最好的拍摄伦理，作品节奏偏慢，但信息扎实。负责官网多部纪录内容的总导演工作。</p>
+          <div class="author-nums"><span><b>46</b>作品</span><span><b>8.2万</b>粉丝</span><span><b>4.9</b>口碑</span></div>
+        </article>
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:linear-gradient(135deg,#b98a1c,#f0c455);color:#221a05">陆</span>
+            <div><b>陆知远</b><span>工艺工程 · 深度测评</span></div>
+          </div>
+          <p>一线工艺工程师，习惯把每次返工都写成复盘笔记。视频里常出现手绘示意图与实物对照，被观众称为“最愿意讲失败案例的博主”。擅长把复杂参数讲成听得懂的语言。</p>
+          <div class="author-nums"><span><b>63</b>作品</span><span><b>11.5万</b>粉丝</span><span><b>4.8</b>口碑</span></div>
+        </article>
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:linear-gradient(135deg,#2f6b52,#5aa77f)">何</span>
+            <div><b>何遇</b><span>供应链 · 经验分享</span></div>
+          </div>
+          <p>从采购助理做到供应链经理，最懂新人的迷茫。她的视频少有宏大叙事，多是报价单、交期表与谈判桌上的具体问题，实用性强，常被同行当作培训素材转发。</p>
+          <div class="author-nums"><span><b>38</b>作品</span><span><b>7.6万</b>粉丝</span><span><b>4.9</b>口碑</span></div>
+        </article>
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:linear-gradient(135deg,#6a4a7a,#a97fbd)">温</span>
+            <div><b>温岑</b><span>质量管控 · 知识科普</span></div>
+          </div>
+          <p>质量部主管，喜欢用实测数据说话。她的内容常从小切口进入，比如一个湿度计、一张记录表，却能牵出整条质量链路，适合希望系统了解品控体系的观众。</p>
+          <div class="author-nums"><span><b>29</b>作品</span><span><b>5.4万</b>粉丝</span><span><b>4.7</b>口碑</span></div>
+        </article>
+        <article class="author-card">
+          <div class="author-top">
+            <span class="avatar" style="background:linear-gradient(135deg,#8a4b2f,#c9825a)">周</span>
+            <div><b>老周</b><span>设备维修 · 实用技巧</span></div>
+          </div>
+          <p>在设备维修岗位干了二十余年，讲话慢、手上快。他的工具箱系列视频被不少职业院校用作辅助教材，弹幕里常见“记笔记”三个字，是最朴素也最真实的认可。</p>
+          <div class="author-nums"><span><b>52</b>作品</span><span><b>9.1万</b>粉丝</span><span><b>4.9</b>口碑</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M7 图文索引 + M8 用户评价 -->
+  <section class="sec band" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Index &amp; Voices</span>
+        <h2 id="reviews-title">图文索引与用户口碑</h2>
+        <p>除了视频，官网也以图文形式沉淀可检索的知识点；同时长期收集用户评价，作为内容改进的重要依据。</p>
+      </div>
+
+      <div class="index-grid" style="margin-bottom:34px">
+        <article class="index-card">
+          <div class="thumb">
+            <svg viewBox="0 0 800 450" role="img" aria-label="图文索引封面：多组金属结构件的尺寸测量对照示意">
+              <rect width="800" height="450" fill="#ece7db"/>
+              <rect x="70" y="70" width="300" height="180" rx="8" fill="#fff" stroke="#c9c2b2" stroke-width="2"/>
+              <rect x="100" y="110" width="180" height="26" rx="6" fill="#2b3649"/>
+              <rect x="100" y="156" width="220" height="14" rx="6" fill="#b6afa0"/>
+              <rect x="100" y="184" width="150" height="14" rx="6" fill="#b6afa0"/>
+              <path d="M300 110v80" stroke="#b98a1c" stroke-width="3"/>
+              <rect x="430" y="70" width="300" height="180" rx="8" fill="#fff" stroke="#c9c2b2" stroke-width="2"/>
+              <circle cx="520" cy="150" r="44" fill="none" stroke="#2b3649" stroke-width="4"/>
+              <path d="M520 106v88M476 150h88" stroke="#c9c2b2" stroke-width="2"/>
+              <rect x="600" y="112" width="90" height="14" rx="6" fill="#b6afa0"/>
+              <rect x="600" y="140" width="70" height="14" rx="6" fill="#b6afa0"/>
+              <rect x="600" y="168" width="84" height="14" rx="6" fill="#b6afa0"/>
+              <rect x="70" y="290" width="660" height="90" rx="8" fill="#2b3649"/>
+              <rect x="96" y="316" width="180" height="14" rx="6" fill="#e2b13c"/>
+              <rect x="96" y="344" width="380" height="10" rx="5" fill="#5a6a86"/>
+              <rect x="560" y="320" width="130" height="34" rx="17" fill="#e2b13c"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>误差来源对照手册：八个常见变量的自查清单</h3>
+            <p>把设备、夹具、材料、环境、人员五类因素拆成八个可自查的问题，配套一张打印版清单，适合班组例会使用。</p>
+            <div class="meta-row"><span>图文 · 约 3,200 字</span><span>更新于 11 月 21 日</span></div>
+          </div>
+        </article>
+        <article class="index-card">
+          <div class="thumb">
+            <svg viewBox="0 0 800 450" role="img" aria-label="图文索引封面：仓库货架与温湿度记录曲线的组合插画">
+              <rect width="800" height="450" fill="#e6eaef"/>
+              <g stroke="#9aa7b8" stroke-width="3" fill="none">
+                <path d="M80 120h640M80 220h640M80 320h640"/>
+                <path d="M120 90v270M300 90v270M480 90v270M660 90v270"/>
+              </g>
+              <g fill="#3a4a66">
+                <rect x="130" y="140" width="150" height="70" rx="5"/>
+                <rect x="310" y="240" width="150" height="70" rx="5"/>
+                <rect x="490" y="140" width="150" height="70" rx="5"/>
+                <rect x="130" y="340" width="150" height="50" rx="5" opacity=".55"/>
+                <rect x="490" y="340" width="150" height="50" rx="5" opacity=".55"/>
+              </g>
+              <path d="M100 400c60-30 110 10 170-20s120-60 190-30 120 40 200-16" fill="none" stroke="#b98a1c" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="660" cy="334" r="10" fill="#b98a1c"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>季节交替期的仓储管理：从一张记录表开始</h3>
+            <p>温湿度、堆叠高度、通风频次与抽检比例，四个维度的实操建议，附三个月实测数据的变化趋势说明。</p>
+            <div class="meta-row"><span>图文 · 约 2,600 字</span><span>更新于 11 月 14 日</span></div>
+          </div>
+        </article>
+        <article class="index-card">
+          <div class="thumb">
+            <svg viewBox="0 0 800 450" role="img" aria-label="图文索引封面：新人入职培训的流程步骤示意图">
+              <rect width="800" height="450" fill="#f3ede0"/>
+              <g font-family="system-ui,sans-serif" font-weight="700">
+                <circle cx="150" cy="150" r="46" fill="#2b3649"/>
+                <text x="150" y="160" fill="#e2b13c" font-size="26" text-anchor="middle">01</text>
+                <circle cx="400" cy="150" r="46" fill="#b98a1c"/>
+                <text x="400" y="160" fill="#fff8e2" font-size="26" text-anchor="middle">02</text>
+                <circle cx="650" cy="150" r="46" fill="#2b3649"/>
+                <text x="650" y="160" fill="#e2b13c" font-size="26" text-anchor="middle">03</text>
+                <path d="M200 150h154M446 150h158" stroke="#b98a1c" stroke-width="4" stroke-dasharray="9 8"/>
+              </g>
+              <rect x="80" y="250" width="640" height="14" rx="7" fill="#2b3649"/>
+              <rect x="80" y="290" width="460" height="12" rx="6" fill="#b6afa0"/>
+              <rect x="80" y="326" width="540" height="12" rx="6" fill="#b6afa0"/>
+              <rect x="80" y="362" width="360" height="12" rx="6" fill="#b6afa0"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>入行第一周：给制造业新人的十二件事</h3>
+            <p>从安全培训、识图基础到工位交接，按天拆解第一周的关键动作，帮助新人更快建立现场感与判断力。</p>
+            <div class="meta-row"><span>图文 · 约 2,900 字</span><span>更新于 11 月 6 日</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="comment-list">
+        <article class="comment">
+          <p>“产线十二时辰”是我今年看过最踏实的一部纪录内容。没有刻意煽情，也没有奇怪的配乐，就是安安静静把十二小时看完，反而被最后那个交接班的握手打动。</p>
+          <footer><b>林间有风</b><span class="stars">★★★★★</span></footer>
+        </article>
+        <article class="comment">
+          <p>作为采购，何遇的报价单拆解帮我省了不少沟通成本。建议下次可以再多讲讲小批量订单的处理方式，我们公司订单量不大，但工序要求挺杂。</p>
+          <footer><b>向南采购</b><span class="stars">★★★★☆</span></footer>
+        </article>
+        <article class="comment">
+          <p>老周的工具箱系列我逐集做了笔记。有个小建议：字幕字号能再大一点吗，车间里用手机看有时候不太清楚。</p>
+          <footer><b>维修小陈</b><span class="stars">★★★★★</span></footer>
+        </article>
+        <article class="comment">
+          <p>官网的播放很干净，没有乱七八糟的弹窗，这一点很难得。内容生态做起来了，希望专题能一直更新下去，别断更。</p>
+          <footer><b>不具名观众</b><span class="stars">★★★★☆</span></footer>
+        </article>
+        <article class="comment">
+          <p>我是职业院校的老师，把“误差来源对照手册”和几集科普视频放在了课堂上，学生反馈比纯讲理论好很多。感谢平台愿意做这种不讨巧的内容。</p>
+          <footer><b>职教周老师</b><span class="stars">★★★★★</span></footer>
+        </article>
+        <article class="comment">
+          <p>整体质量在线，但希望评论区能再多一些不同意见的讨论，现在好评偏多，看久了会有点单一。</p>
+          <footer><b>路过的审稿人</b><span class="stars">★★★☆☆</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M10 企业动态 + M11 合作品牌 -->
+  <section class="sec" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates &amp; Partners</span>
+        <h2 id="news-title">企业动态与合作伙伴</h2>
+        <p>官方网站定期发布品牌资讯与内容更新日志，也在此致谢与我们共同推动制造内容生态的合作伙伴。</p>
+      </div>
+      <div class="news">
+        <div class="news-item">
+          <time datetime="2026-11-25">2026.11.25</time>
+          <div><h3>“匠心制造季”第二期开放报名，新增现场拍摄支持</h3><p>本期面向中小供应商开放 20 个名额，提供拍摄场地与基础剪辑指导，报名通道已在投稿页面上线。</p></div>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <div><h3>官网内容库完成 4K 正版化升级，新增字幕与章节标记</h3><p>首批 120 条精品内容完成画质与字幕规范统一，观众可通过章节标记快速跳转到关心的工序说明。</p></div>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-09">2026.11.09</time>
+          <div><h3>魏指工贸与三所职业院校签署内容合作协议</h3><p>双方将共同开发制造类教学素材，首期计划产出 30 条微课视频，内容由企业工程师与院校教师联合审校。</p></div>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <div><h3>创作者激励计划第三期结算完成，共 87 位创作者获得支持</h3><p>本期激励覆盖纪实、科普与经验分享三类内容，后续将持续优化评审标准并公开评审意见摘要。</p></div>
+        </div>
+      </div>
+
+      <div class="partners" style="margin-top:28px">
+        <div class="partner">恒铄精工<small>结构件合作</small></div>
+        <div class="partner">青岚材料<small>材料研究</small></div>
+        <div class="partner">拾光映画<small>影像制作</small></div>
+        <div class="partner">理工大学工训中心<small>教学共建</small></div>
+        <div class="partner">城南职校<small>人才培养</small></div>
+        <div class="partner">衡准检测<small>质量检测</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M12 FAQ + M13 联系投稿 -->
+  <section class="sec band-dark" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Help &amp; Submit</span>
+        <h2 id="faq-title">帮助中心与投稿入口</h2>
+        <p>关于魏指工贸官方网站的内容观看、创作者合作与投稿流程，以下问题整理了最常见的情况；仍有疑问可通过投稿入口留言。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>官网的视频可以转载或用于教学吗？</summary>
+          <p>标注“正版”字样的内容可在保留出处与创作者署名的前提下用于非商业教学场景；如需商业使用或二次剪辑，请通过投稿入口提交申请，我们会在三个工作日内回复。</p>
+        </details>
+        <details>
+          <summary>我不是制造业从业者，可以投稿吗？</summary>
+          <p>可以。我们欢迎所有关注制造的创作者，选题可以是城市探索中的产业带观察、生活中的工艺美学，或者对某个制造话题的好奇追问。内容团队会提供事实核查支持。</p>
+        </details>
+        <details>
+          <summary>投稿后多久能收到反馈？</summary>
+          <p>一般在一周内给出初审意见，若进入拍摄协助阶段，会同步安排对接人与时间表。未通过的稿件我们也会给出具体建议，方便后续修改。</p>
+        </details>
+        <details>
+          <summary>为什么有些视频只有文字索引，没有完整视频？</summary>
+          <p>部分内容涉及客户信息或工艺细节，需完成脱敏与授权流程后才会开放视频版本，在此之前先以图文索引形式提供核心知识点。</p>
+        </details>
+        <details>
+          <summary>如何参加“人人九九黑白b”创作者挑战？</summary>
+          <p>在投稿入口选择“挑战投稿”类型，填写选题与内容简介即可。每期挑战会公布主题方向与评审维度，优秀作品进入官网首页推荐并获得创作激励。</p>
+        </details>
+        <details>
+          <summary>官网会开放工厂参观吗？</summary>
+          <p>会。我们每季度组织一次开放日，面向院校师生、创作者与合作伙伴，参观需提前预约。具体安排会在企业动态中发布，敬请关注官方发布信息。</p>
+        </details>
+      </div>
+
+      <div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:#1e2431;border:1px solid #2b3241;border-radius:14px;padding:22px 24px">
+        <div style="max-width:52ch">
+          <h3 style="margin:0 0 6px;font-size:18px">有选题、有素材，或者只是想聊一聊？</h3>
+          <p style="margin:0;color:#a5a29a;font-size:14px">通过投稿入口提交内容简介，或使用下方按钮复制本页链接分享给同行。我们认真对待每一份来信。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <button class="btn btn-gold" id="submitBtn2" type="button">我要投稿</button>
+          <button class="btn btn-ghost" style="color:#e9e6dd;border-color:#3a4356" id="contactBtn" type="button">联系与合作</button>
+          <button class="btn btn-ghost" style="color:#e9e6dd;border-color:#3a4356" data-copy type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="gap:11px">
+          <span class="brand-mark">魏</span>
+          <span class="brand-name">魏指工贸有限公司<small style="color:#8f8d86">WEIZHI VIDEO</small></span>
+        </div>
+        <p>魏指工贸有限公司官方网站 · 工贸垂直领域的原创视频内容平台。我们以高清、正版、专业的精品内容，持续构建值得信赖的创作者社区与内容生态。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#videos">精品内容库</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+          <li><a href="#insight">关键词解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">企业简介</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#faq" data-open-submit>创作者投稿</a></li>
+          <li><a href="#faq" data-open-contact>联系与合作</a></li>
+          <li><a href="#topics">挑战报名</a></li>
+          <li><a href="#footer">官方发布</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 魏指工贸有限公司 版权所有 · 持续运营中 · 本站内容为原创或已获授权</span>
+      <span>备案号：赣ICP备2026001234号-1</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">创作者投稿通道</h3>
+    <p>填写基本信息与选题简述，内容团队将在一周内给出初审意见。所有投稿默认同意魏指工贸官方网站的内容审校规范。</p>
+    <form id="submitForm">
+      <label for="fName">你的称呼</label>
+      <input id="fName" name="name" type="text" placeholder="例如：陆知远" required>
+      <label for="fTopic">选题方向</label>
+      <select id="fTopic" name="topic">
+        <option>工艺与制造现场记录</option>
+        <option>行业观察与经验分享</option>
+        <option>创作者挑战投稿</option>
+        <option>知识科普与教学素材</option>
+      </select>
+      <label for="fDesc">内容简介</label>
+      <textarea id="fDesc" name="desc" placeholder="用两三句话描述你的选题与拍摄计划…" required></textarea>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<!-- 联系弹窗 -->
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="contactTitle">联系与合作</h3>
+    <p>商务合作、内容授权、院校共建与开放日预约，均可通过以下方式联系魏指工贸有限公司品牌与内容中心。</p>
+    <p style="margin-bottom:6px"><b>合作邮箱：</b>brand@weizhi-video.example</p>
+    <p style="margin-bottom:6px"><b>投稿咨询：</b>creator@weizhi-video.example</p>
+    <p style="margin-bottom:6px"><b>工作时间：</b>周一至周五 09:00–18:00</p>
+    <p style="color:#6b6a66;font-size:13px">我们会在两个工作日内回复，感谢你的耐心与信任。</p>
+    <button class="btn btn-ghost" type="button" data-close style="width:100%;justify-content:center;margin-top:6px">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var headerEl = document.querySelector('.site-header');
+  var topbarEl = document.querySelector('.topbar');
+
+  function syncOffset(){
+    var h = (headerEl ? headerEl.offsetHeight : 64) + (topbarEl ? topbarEl.offsetHeight : 38);
+    document.documentElement.style.setProperty('--header-h', h + 'px');
+  }
+  syncOffset();
+  window.addEventListener('resize', syncOffset);
+
+  /* 移动端导航 */
+  var nav = document.getElementById('nav');
+  var toggle = document.getElementById('menuToggle');
+  if (toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.setAttribute('aria-label','展开导航菜单');
+      }
+    });
+  }
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 搜索前端反馈 */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('q');
+  var hint = document.getElementById('searchHint');
+  var hintText = document.getElementById('searchHintText');
+
+  var pool = [
+    '产线十二时辰', '夹具返工复盘', '加工报价单解读', '仓储温湿度管理',
+    '设备维修工具箱', '95后操作员日常', '误差来源对照', '入行第一周',
+    '匠心制造季', '创作者挑战', '产业带漫游', '质量复盘'
+  ];
+
+  function runSearch(kw){
+    kw = (kw || '').trim();
+    if (!kw){
+      hint.classList.remove('show');
+      return;
+    }
+    var hits = pool.filter(function(x){ return x.indexOf(kw) !== -1; });
+    if (hits.length === 0){
+      hintText.innerHTML = '未找到与「<b>' + escapeHTML(kw) + '</b>」直接匹配的内容，已为你推荐：' +
+        '<b>产线十二时辰</b>、<b>误差来源对照</b>、<b>创作者挑战</b>';
+    } else {
+      hintText.innerHTML = '与「<b>' + escapeHTML(kw) + '</b>」相关的内容：' +
+        hits.slice(0,6).map(function(x){ return '<b>' + escapeHTML(x) + '</b>'; }).join('、');
+    }
+    hint.classList.add('show');
+  }
+
+  function escapeHTML(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  if (form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      runSearch(input ? input.value : '');
+      toast('已为你检索相关内容');
+    });
+  }
+  if (input){
+    var t = null;
+    input.addEventListener('input', function(){
+      clearTimeout(t);
+      t = setTimeout(function(){ runSearch(input.value); }, 320);
+    });
+  }
+
+  /* 点赞 +1/-1 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-like]');
+    if (!btn) return;
+    var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+    var span = btn.querySelector('.n');
+    var cur = parseInt((span ? span.textContent : '0').replace(/[^\d]/g,''), 10) || 0;
+    var liked = btn.classList.toggle('on');
+    var next = liked ? cur + 1 : Math.max(0, cur - 1);
+    if (span) span.textContent = next.toLocaleString('en-US');
+    toast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏切换 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-fav]');
+    if (!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.textContent = on ? '♥ 已收藏' : '♡ 收藏';
+    toast(on ? '已收藏到你的内容夹' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可分享给同事或同行');
+      }).catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast('链接已复制，可分享给同事或同行');
+    }catch(err){
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  }
+  document.addEventListener('click', function(e){
+    if (e.target.closest('[data-copy]')) copyLink();
+  });
+
+  /* 反馈弹窗 */
+  var reportModal = null;
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-report]');
+    if (!btn) return;
+    if (!reportModal){
+      reportModal = document.createElement('div');
+      reportModal.className = 'modal';
+      reportModal.setAttribute('role','dialog');
+      reportModal.setAttribute('aria-modal','true');
+      reportModal.innerHTML =
+        '<div class="modal-box">' +
+        '<button class="modal-close" type="button" data-close aria-label="关闭">×</button>' +
+        '<h3>内容反馈</h3>' +
+        '<p>如发现内容存在事实错误、画面不当或版权问题，请简要描述，我们会尽快核查处理。</p>' +
+        '<form id="reportForm">' +
+        '<label for="rType">反馈类型</label>' +
+        '<select id="rType"><option>事实或数据有误</option><option>画面或表述不当</option><option>版权与授权问题</option><option>其他建议</option></select>' +
+        '<label for="rDesc">补充说明</label>' +
+        '<textarea id="rDesc" placeholder="请描述具体位置与问题…" required></textarea>' +
+        '<button class="btn btn-primary" type="submit">提交反馈</button>' +
+        '</form></div>';
+      document.body.appendChild(reportModal);
+      reportModal.addEventListener('click', function(ev){
+        if (ev.target === reportModal || ev.target.closest('[data-close]')){
+          reportModal.classList.remove('show');
+        }
+      });
+      reportModal.querySelector('#reportForm').addEventListener('submit', function(ev){
+        ev.preventDefault();
+        reportModal.classList.remove('show');
+        toast('反馈已提交，感谢你帮助我们改进内容');
+        ev.target.reset();
+      });
+    }
+    reportModal.classList.add('show');
+  });
+
+  /* 投稿 / 联系 弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var contactModal = document.getElementById('contactModal');
+
+  function openModal(m){
+    if (!m) return;
+    m.classList.add('show');
+    var first = m.querySelector('input, select, textarea, button');
+    if (first) setTimeout(function(){ first.focus(); }, 40);
+  }
+  function closeModal(m){ if (m) m.classList.remove('show'); }
+
+  ['submitBtn','submitBtn2'].forEach(function(id){
+    var b = document.getElementById(id);
+    if (b) b.addEventListener('click', function(){ openModal(submitModal); });
+  });
+  var contactBtn = document.getElementById('contactBtn');
+  if (contactBtn) contactBtn.addEventListener('click', function(){ openModal(contactModal); });
+
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('[data-open-submit]');
+    if (a){ e.preventDefault(); openModal(submitModal); }
+    var c = e.target.closest('[data-open-contact]');
+    if (c){ e.preventDefault(); openModal(contactModal); }
+    var cl = e.target.closest('[data-close]');
+    if (cl){ var box = cl.closest('.modal'); closeModal(box); }
+    if (e.target.classList && e.target.classList.contains('modal')) closeModal(e.target);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+      if (nav) nav.classList.remove('open');
+    }
+  });
+
+  var submitForm = document.getElementById('submitForm');
+  if (submitForm){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal(submitModal);
+      toast('投稿已提交，内容团队将在一周内联系你');
+      submitForm.reset();
+    });
+  }
+
+  /* 数字滚动 */
+  var counters = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
+  function animate(el){
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var suffix = el.querySelector('i');
+    var plain = (el.textContent || '').replace(/[^\d.]/g,'');
+    var start = 0;
+    var dur = 1100;
+    var t0 = null;
+    function step(ts){
+      if (!t0) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur);
+      var ease = 1 - Math.pow(1 - p, 3);
+      var val = Math.round(start + (target - start) * ease);
+      el.textContent = val.toLocaleString('en-US');
+      if (suffix){
+        suffix = document.createElement('i');
+        suffix.textContent = '%';
+        el.appendChild(suffix);
+      }
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){
+          animate(en.target);
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:.4});
+    counters.forEach(function(c){ io.observe(c); });
+  } else {
+    counters.forEach(animate);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if (!toTop) return;
+    if (window.scrollY > 460) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if (toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+  </html>
